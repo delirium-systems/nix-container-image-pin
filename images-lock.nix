@@ -5,16 +5,16 @@
       sha256 = "sha256-kNOIR5SqVnGcPb6lOUKsv4KbIkMNCN9LvwARPvyGPTA=";
     };
     "docker.io/openspeedtest/latest:latest" = {
-      ref = "docker.io/openspeedtest/latest@sha256:97a83c2e001171d9230f2a8c27cf366f16a3ae69ebd8afd709b7a89849c7a20d";
-      sha256 = "sha256-PuOw2jSZjPka4b9wfUgXwjI+ptV4RHGfq2oRxH3rRso=";
+      ref = "docker.io/openspeedtest/latest@sha256:f37e72275846af1d48a14c24d072205a303ffa652f7ba12f9c59360fa319d599";
+      sha256 = "sha256-OFin2RSzmBb7T7IxogcZmHhqZ8JPrIvlRYcZrfKeUKY=";
     };
     "docker.io/itzcrazykns1337/perplexica:main" = {
       ref = "docker.io/itzcrazykns1337/perplexica@sha256:8b859d3b01484d6b9571d235096ece5953431131c71acbb6569b1e58396ef48a";
       sha256 = "sha256-qNvc+Do6Di3RfJOjYZOIauizWW6PoazZRutG5MPGSqY=";
     };
     "docker.io/clusterzx/paperless-ai:latest" = {
-      ref = "docker.io/clusterzx/paperless-ai@sha256:51fcb48ecf4ec778c40299c32db8ca42a924c952857a7b1d919c173e1463608e";
-      sha256 = "sha256-Oux0rzcDRO/d/n8Qc6pQGUnV9WalqaiDBUquqcZZjg8=";
+      ref = "docker.io/clusterzx/paperless-ai@sha256:09a2a800d875c2fac7ae33cbc4f17a9a5186aae4603be5175217cd9eeadf4c12";
+      sha256 = "sha256-hNngxUzhLug+QERdNWV1jVkDGwdLt/zpXfORGoydRxM=";
     };
     "ghcr.io/toeverything/affine:stable" = {
       ref = "ghcr.io/toeverything/affine@sha256:c312116a134184947d98749c8a8e29f4e3bc97f4f2a51c9a3497f9baea2eec2b";
@@ -47,16 +47,16 @@
       sha256 = "sha256-IaAg4n8flb8f3t70j1rG2bveYoET3MBu3Kna85QiFfA=";
     };
     "docker.io/clusterzx/paperless-ai:latest" = {
-      ref = "docker.io/clusterzx/paperless-ai@sha256:99dc1330730d2c9754befaff1540362ea4a8d19d3ccea95526719690e824cbb9";
-      sha256 = "sha256-tdxJ6sJdNWYgf8mNIaXYaCKQCzCGvQ4Exc6UR1fndKQ=";
+      ref = "docker.io/clusterzx/paperless-ai@sha256:dd9dc7deb525f875a7a55a646e45240853b7a3f412725b4fbb9bcce378068e38";
+      sha256 = "sha256-oRl9OGxJcpBD+QHLzYHTb9fV9uYN0xS4EkILe7RV/oM=";
     };
     "ghcr.io/home-assistant/home-assistant:stable" = {
       ref = "ghcr.io/home-assistant/home-assistant@sha256:5db329c3a474bc7c33da58548703b2c6404d6f0285fbd937c3e6417f08f7a778";
       sha256 = "sha256-VdXC4qaYm1VjK9KGaB7fP7zGox7W7xiLd4XxGjzi0zU=";
     };
     "docker.io/openspeedtest/latest:latest" = {
-      ref = "docker.io/openspeedtest/latest@sha256:de0f5f38ea19bd796a512163e47bf131acf139654ebbd89e17ce507c46ebb1a6";
-      sha256 = "sha256-hRS7Eg632T0yTyYbe2DVjC63FmYB9pKMTQIFalkcXis=";
+      ref = "docker.io/openspeedtest/latest@sha256:15fcf592b74456f756b69d85e0d026664b9e2810053feee8b7cd46c8fdb1e130";
+      sha256 = "sha256-7CmIMa9P7OOngEE4SnQgOusSl5b1F1zRL92O4a5s/P4=";
     };
     "ghcr.io/danielbrendel/hortusfox-web:latest" = {
       ref = "ghcr.io/danielbrendel/hortusfox-web@sha256:ca61ef95c0474c7e52abe2b7d1fb5ec1f96570e8bb32dbaaf071043dab8853ee";
@@ -85,16 +85,16 @@
       sha256 = "sha256-XK4sBCftci6OVXozwB9uyR8hd5LWtLN99aXZWU2P58M=";
     };
     "docker.io/openspeedtest/latest:latest" = {
-      ref = "docker.io/openspeedtest/latest@sha256:77a8d6da34daee46eac410d9dc8598b74af2087b9464f57297093edda83006a9";
-      sha256 = "sha256-yCP448dKgZJ2Fh+3Cafxj1fb9bKHpBOtJRXedApclhM=";
+      ref = "docker.io/openspeedtest/latest@sha256:de2c18532ca07e7a9343d9492037401f68242555987294c02aae41803fcc4e0a";
+      sha256 = "sha256-3IIZX4I37OXCbSa8Mp9QcJ/y9jKd3I60RaEYdzuDo0Y=";
     };
   };
   armv6l-linux = {
   };
   i686-linux = {
     "docker.io/openspeedtest/latest:latest" = {
-      ref = "docker.io/openspeedtest/latest@sha256:01da46652e4d8bab303f8da9b6c4369644b0cbecbb61a0233f261430c47399f4";
-      sha256 = "sha256-Fb8DtI+gHYYqsa1D9ikJ/lhQJrvRhitaDbujBtwSN/0=";
+      ref = "docker.io/openspeedtest/latest@sha256:4b4b502090c33567bc9bff9296d7b8905b154c41404f3cffc1ee71453e710a44";
+      sha256 = "sha256-7Mr4IvvB7eYBm1E4lGtBVZGNsmpnSFoYFYilvYlIlsw=";
     };
   };
 }
