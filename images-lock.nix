@@ -13,8 +13,8 @@
       sha256 = "sha256-qNvc+Do6Di3RfJOjYZOIauizWW6PoazZRutG5MPGSqY=";
     };
     "docker.io/clusterzx/paperless-ai:latest" = {
-      ref = "docker.io/clusterzx/paperless-ai@sha256:7752e7d9fc742aa2577b97a36dd3d9132b979b88b5b879d7146c50e9638d745f";
-      sha256 = "sha256-DWc67rnEQu1WPGzTycb7Qmz5NZ47+7JzT1fDW8YGHEM=";
+      ref = "docker.io/clusterzx/paperless-ai@sha256:5c0bdfb6072d8b72bcdd7031e7fca05dc491e67edbe6b75854c1c5de402c51b2";
+      sha256 = "sha256-uXnRozGCNv0YMzvGE/9uksIEe5RE+ZJfcLZmNWGcVYg=";
     };
     "ghcr.io/toeverything/affine:stable" = {
       ref = "ghcr.io/toeverything/affine@sha256:c312116a134184947d98749c8a8e29f4e3bc97f4f2a51c9a3497f9baea2eec2b";
@@ -29,8 +29,8 @@
       sha256 = "sha256-4KaEN8j980eA11EO8YGzM4ZHTRXxR+rR4CpO7cJLHtY=";
     };
     "ghcr.io/home-assistant/home-assistant:stable" = {
-      ref = "ghcr.io/home-assistant/home-assistant@sha256:fbbd521bd989893b6c350877d17e1eb1126b6a1bfb715c28e6945f1c82ae0093";
-      sha256 = "sha256-hJrzOaPF/b8sirG/9dBcAM9PN48RxcttvwWwZWGoSM4=";
+      ref = "ghcr.io/home-assistant/home-assistant@sha256:6bdeff76dcd53d628418b33bc58864c21cf908bedafdec045de0e9802fd431d1";
+      sha256 = "sha256-I/X2CFkJe8VOGC7Q3j1jwsHuP7pwKrvUs6pnl+ykSyw=";
     };
     "ghcr.io/danielbrendel/hortusfox-web:latest" = {
       ref = "ghcr.io/danielbrendel/hortusfox-web@sha256:b7546f88f56968e880d19f20c0bcb459f645847d07a5be2c6bc0264b48a8e99e";
@@ -47,12 +47,12 @@
       sha256 = "sha256-IaAg4n8flb8f3t70j1rG2bveYoET3MBu3Kna85QiFfA=";
     };
     "docker.io/clusterzx/paperless-ai:latest" = {
-      ref = "docker.io/clusterzx/paperless-ai@sha256:c6ab503abffd230ede3d434e1022135db1805d18f61ce4a693a3c88989d423e3";
-      sha256 = "sha256-xgIoSgPJIdqf9hjFV99L40AaKk9cU/HLDKdQEHhyRS4=";
+      ref = "docker.io/clusterzx/paperless-ai@sha256:c401ae9c0ea76d65de17959ae6ebb4e1dca2492d7c32203844882274e7f33430";
+      sha256 = "sha256-axHxlEhMFlcs9YwOnP/Q4+7LcARPiUkUPoiVBtGzzTs=";
     };
     "ghcr.io/home-assistant/home-assistant:stable" = {
-      ref = "ghcr.io/home-assistant/home-assistant@sha256:ee500645d61b5483d0b05eebd4f2de22c390618ec178df0e1114a77d40d6d650";
-      sha256 = "sha256-OmO9kOMOlkhzxFB5pnUh2fNIyOioggsE/GMLjXawWtY=";
+      ref = "ghcr.io/home-assistant/home-assistant@sha256:1e012167d650898aed39e087eeeee982cb1a40122286400e5e11b54ece702a12";
+      sha256 = "sha256-vfKFUYs+5gCNJ5mDKrKAnsxORBHuBsVbaR3rlixGYkw=";
     };
     "docker.io/openspeedtest/latest:latest" = {
       ref = "docker.io/openspeedtest/latest@sha256:15fcf592b74456f756b69d85e0d026664b9e2810053feee8b7cd46c8fdb1e130";
