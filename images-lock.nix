@@ -13,8 +13,8 @@
       sha256 = "sha256-qNvc+Do6Di3RfJOjYZOIauizWW6PoazZRutG5MPGSqY=";
     };
     "docker.io/clusterzx/paperless-ai:latest" = {
-      ref = "docker.io/clusterzx/paperless-ai@sha256:d910e1c8e24bfc2df6ffaf11e3a8f2640cff30798058edb6a004bf26bf014b94";
-      sha256 = "sha256-miQqHe7KQdk56F1p/QddA5M4pkU0vtsEfO2A3fFh9LI=";
+      ref = "docker.io/clusterzx/paperless-ai@sha256:bc654a93323045db960b728696e9c4c69b614eb4fb0e1a1dfacdd2e2857aa887";
+      sha256 = "sha256-8nwRzz0pCtU/kOT7dhFoUQyYFKu59kNf554BDIsadug=";
     };
     "ghcr.io/toeverything/affine:stable" = {
       ref = "ghcr.io/toeverything/affine@sha256:c312116a134184947d98749c8a8e29f4e3bc97f4f2a51c9a3497f9baea2eec2b";
@@ -47,8 +47,8 @@
       sha256 = "sha256-IaAg4n8flb8f3t70j1rG2bveYoET3MBu3Kna85QiFfA=";
     };
     "docker.io/clusterzx/paperless-ai:latest" = {
-      ref = "docker.io/clusterzx/paperless-ai@sha256:5118f027e54912463be2d5ca07e957df40c43de4e25f756be06653c16b159131";
-      sha256 = "sha256-rqmK5/D131QV5WA+GiHWCuSOIk+doUEcyXEPp3DJVB4=";
+      ref = "docker.io/clusterzx/paperless-ai@sha256:7c9283fa1890bcda55b30149a3e567f06e1e96cc0bd4728901b768ffb08304e5";
+      sha256 = "sha256-x9g5xg/yjjJGXJNg5hZ9sMMtQN5mUAbregAm2qfk5CE=";
     };
     "ghcr.io/home-assistant/home-assistant:stable" = {
       ref = "ghcr.io/home-assistant/home-assistant@sha256:59973221d31e6d6f1b59212011a7eb3b35b566806b194378e9900c025b35b010";
