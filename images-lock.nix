@@ -1,8 +1,8 @@
 {
   x86_64-linux = {
     "docker.io/manifestdotbuild/manifest:latest" = {
-      ref = "docker.io/manifestdotbuild/manifest@sha256:213b02e539b2f63d4817f341faca602ce76b8c6894eadaab9ac6a280e6a10674";
-      sha256 = "sha256-wxkde4FffOM2K+b0OOI7KWxOLi7MUsVx3AbR9WW7/yg=";
+      ref = "docker.io/manifestdotbuild/manifest@sha256:6787d7d8298e11e6bf3e8e85ac562ce39b406533547c7521c8d76f3e76918755";
+      sha256 = "sha256-30HqVUbNR9Waz8yaAFpnu1Nwn1ICCP7fvQvcHGlLnaE=";
     };
     "docker.io/openspeedtest/latest:latest" = {
       ref = "docker.io/openspeedtest/latest@sha256:f37e72275846af1d48a14c24d072205a303ffa652f7ba12f9c59360fa319d599";
@@ -33,8 +33,8 @@
       sha256 = "sha256-/kj4Fj7YxJWnN9ZlhD0k1AyWi9c/rfjRDowCNI5XQGg=";
     };
     "ghcr.io/danielbrendel/hortusfox-web:latest" = {
-      ref = "ghcr.io/danielbrendel/hortusfox-web@sha256:b7546f88f56968e880d19f20c0bcb459f645847d07a5be2c6bc0264b48a8e99e";
-      sha256 = "sha256-1eXKaUTAsXXLL5z3+ttVbWnOCayicRsppFWrwuS9aGs=";
+      ref = "ghcr.io/danielbrendel/hortusfox-web@sha256:9f611ee35b62e5902c1c653bca3cbb03793d984897ce3a6810da3efd878b3320";
+      sha256 = "sha256-xiScFZliL1CMOggE0LbX2tmbbvjG88tMZ3Yxk2ubEX0=";
     };
   };
   aarch64-linux = {
@@ -59,8 +59,8 @@
       sha256 = "sha256-7CmIMa9P7OOngEE4SnQgOusSl5b1F1zRL92O4a5s/P4=";
     };
     "ghcr.io/danielbrendel/hortusfox-web:latest" = {
-      ref = "ghcr.io/danielbrendel/hortusfox-web@sha256:ca61ef95c0474c7e52abe2b7d1fb5ec1f96570e8bb32dbaaf071043dab8853ee";
-      sha256 = "sha256-WtcUqWsDeu9gta8PFCHiGrlfEDB3PJqFedFSaIiHkE0=";
+      ref = "ghcr.io/danielbrendel/hortusfox-web@sha256:5df587b1ee8b66440681bade953d09d2c27e62ed456a523b0db52bad55f516c1";
+      sha256 = "sha256-28cc4tPgMLO4xpFL+7HSPrEDn/h6zwiRhmW1jOsj/kk=";
     };
     "ghcr.io/ignisda/ryot:v8" = {
       ref = "ghcr.io/ignisda/ryot@sha256:933aba89979b8d664ec68b97ff4ffafe898e146c72410e7032486342b5781128";
@@ -71,14 +71,14 @@
       sha256 = "sha256-qF/LER0GXTisLeKmzAp8QDD549XG+yecTl7l7dQuJ8s=";
     };
     "docker.io/manifestdotbuild/manifest:latest" = {
-      ref = "docker.io/manifestdotbuild/manifest@sha256:e2c0b06d81af78b05ea06e368f100639823358790731db9661feefeb4d452018";
-      sha256 = "sha256-eWOF/ZEGADdvy77c7HZb4Ekeo9sMaPieh7HPSDuXWsY=";
+      ref = "docker.io/manifestdotbuild/manifest@sha256:d8c23dc09eb060203e10127c5140baea74354e6b10e586244c0dd14ca712f74f";
+      sha256 = "sha256-0iyO4oWABRnTk8kZRZcFXSq73DJiop+laLm5YY+5QpA=";
     };
   };
   armv7l-linux = {
     "ghcr.io/danielbrendel/hortusfox-web:latest" = {
-      ref = "ghcr.io/danielbrendel/hortusfox-web@sha256:3499e5214047b11b9c409467a4d26cd925008863ada68cb6005cc5edcd5efcd8";
-      sha256 = "sha256-fsVZNbA9T1UsTy9CNTdW1tHQUFOxVgXhey45RVOtb84=";
+      ref = "ghcr.io/danielbrendel/hortusfox-web@sha256:46492f7acbb7456b0e1904d61bb9f474a7a63e8c024af70d8377176aa91caed5";
+      sha256 = "sha256-EI8Ck0mhX1u3xE+PfqV9e3OU58sRkQjJaeqzZxzZGv0=";
     };
     "ghcr.io/toeverything/affine:stable" = {
       ref = "ghcr.io/toeverything/affine@sha256:558feb6d651ac5433a3c05d0c5459f3e5cbc659c1bc531598c6768163da630ff";
