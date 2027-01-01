@@ -1,8 +1,8 @@
 {
   x86_64-linux = {
     "docker.io/manifestdotbuild/manifest:latest" = {
-      ref = "docker.io/manifestdotbuild/manifest@sha256:c708ef16a3f188422488a9503215c066a9c8d418386328cc199c42d8f36ef836";
-      sha256 = "sha256-UK8xQ4Bh0nNc+pjzesnGo+ngmXFJZBa4HKI2tOVUqMM=";
+      ref = "docker.io/manifestdotbuild/manifest@sha256:d2864afaea529a74f58872c989daaee88d797f09af60a406043dab686be27159";
+      sha256 = "sha256-FUz0ZfZRuGTFQuhpBFhaz7nkVmnYdnDw2WZupeiEUOM=";
     };
     "docker.io/openspeedtest/latest:latest" = {
       ref = "docker.io/openspeedtest/latest@sha256:f37e72275846af1d48a14c24d072205a303ffa652f7ba12f9c59360fa319d599";
@@ -13,8 +13,8 @@
       sha256 = "sha256-qNvc+Do6Di3RfJOjYZOIauizWW6PoazZRutG5MPGSqY=";
     };
     "docker.io/clusterzx/paperless-ai:latest" = {
-      ref = "docker.io/clusterzx/paperless-ai@sha256:6d4940a4e78517df095bead20a8cfebf39237f9489fa921b3dc2297eb94a27fd";
-      sha256 = "sha256-8IPTR2Q0gBePEwFK0V6w34sxy3xGQuj2TgD0xg0calE=";
+      ref = "docker.io/clusterzx/paperless-ai@sha256:dc9bcf163cddad49f10b5a5629571e6fff349a4fa8f7a42c118286117b5fac1b";
+      sha256 = "sha256-gnZRHC1JhreIFr9TrXOhITYIxCVGIPikzbSDJcUk+tQ=";
     };
     "ghcr.io/toeverything/affine:stable" = {
       ref = "ghcr.io/toeverything/affine@sha256:db62684274b9c24f202cff23b96504be9b3a061c4fc5991eae91253dd5d1159a";
@@ -47,8 +47,8 @@
       sha256 = "sha256-IaAg4n8flb8f3t70j1rG2bveYoET3MBu3Kna85QiFfA=";
     };
     "docker.io/clusterzx/paperless-ai:latest" = {
-      ref = "docker.io/clusterzx/paperless-ai@sha256:5f86b8901a8be182b6d87e664cd016f488911851131b0debf3835c35c7be7773";
-      sha256 = "sha256-Z0tOWBwZTxGaQL4xwjXMe0lXhTCk+0MHJlAVwqjZ7aE=";
+      ref = "docker.io/clusterzx/paperless-ai@sha256:32bbcfc23457c615429bcd11865f09397a45c4251e0c6cd0c34640ee63980ee3";
+      sha256 = "sha256-3M5IoQ8Tnl6UwtQY24veubeufvFJi+mtiDepyneVTvs=";
     };
     "ghcr.io/home-assistant/home-assistant:stable" = {
       ref = "ghcr.io/home-assistant/home-assistant@sha256:f69e2ed497d2b2254c7646ee985d04c1761a290b6224b03d41bdd62f48490276";
@@ -71,8 +71,8 @@
       sha256 = "sha256-qF/LER0GXTisLeKmzAp8QDD549XG+yecTl7l7dQuJ8s=";
     };
     "docker.io/manifestdotbuild/manifest:latest" = {
-      ref = "docker.io/manifestdotbuild/manifest@sha256:e7ab70af6135214966e9246a1a7ca852fbeddc185724047349223e4a9e982172";
-      sha256 = "sha256-bQGZCb43SlMakHmzGaNwpYWVZqepgjA2q6esoaDPv1M=";
+      ref = "docker.io/manifestdotbuild/manifest@sha256:6c1fa300aa817f6a81f9024a231cc704ae4dfab2fbd3ce4451ccd68f8f9f81d6";
+      sha256 = "sha256-dxgMr+BCf0beJ1NV6jnz5Fb6mbRPTi2yEUwGwfz93Es=";
     };
   };
   armv7l-linux = {
